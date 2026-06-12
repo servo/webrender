@@ -51,3 +51,17 @@ example.
 
 See [this gist](https://gist.github.com/finalfantasia/129cae811e02bf4551ac) for
 how to make the text tests useful in Fedora, for example.
+
+# Publishing
+
+When publishing these crates to crates.io, the must be published in order.
+
+- `wr_malloc_size_of`: **DO NOT PUBLISH THIS CRATE**. It is released from the upstream repository.
+- `webrender_build`
+- `glsl-to-cxx`
+- `swgl`
+- `peek-poke-derive` (`peek-poke/peek-poke-derive`)
+- `peek-poke` (`peek-poke/peek-poke-derive`)
+- `webrender-api`
+- `wr_glyph_rasterizer`
+- `webrender`
