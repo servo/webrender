@@ -375,6 +375,10 @@ impl ImageData {
         ImageData::Raw(Arc::new(bytes))
     }
 
+    /// Mints a new raw ImageData from Arc-ed bytes.
+    pub fn new_shared(bytes: Arc<Vec<u8>>) -> Self {
+        ImageData::Raw(bytes)
+    }
 }
 
 /// The resources exposed by the resource cache available for use by the blob rasterizer.

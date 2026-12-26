@@ -358,6 +358,11 @@ impl Transaction {
     }
 
 
+    /// Add a set of persistent resource updates to apply as part of this transaction.
+    pub fn update_resources(&mut self, mut resources: Vec<ResourceUpdate>) {
+        self.resource_updates.append(&mut resources);
+    }
+
     // Note: Gecko uses this to get notified when a transaction that contains
     // potentially long blob rasterization or scene build is ready to be rendered.
     // so that the tab-switching integration can react adequately when tab
